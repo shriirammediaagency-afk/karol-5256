@@ -1,106 +1,743 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Basic -->
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Master the Market – Beginner's Guide</title>
-  <meta name="description" content="100% free stock market education. Learn chart reading, technical analysis, and risk management. No buy/sell tips. For learning purpose only.">
-  <link rel="canonical" href="https://example.com/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRADE WITH KAROL 📈 ( SEBI REGISTERED) — Telegram Channel</title>
+  <!-- Load Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Performance -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&display=swap" rel="stylesheet">
-
-  <!-- Favicons (optional) -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Master the Market – Beginner's Guide">
-  <meta property="og:description" content="Learn charts & risk management. No buy/sell tips. 100% educational.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://example.com/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1600&auto=format&fit=crop">
-
-  <!-- Minimal CSS (inline for speed) -->
   <style>
-    :root{
-      --bg1:#0c0c1d;
-      --bg2:#1a1a2b;
-      --brand: #00f0ff;
-      --brand-2:#00f0ff;
-      --text:#ffffff;
-      --muted:#b5b5c3;
+    /* =========================================
+       RESET & BASE STYLES
+       ========================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0}
-    body{
-      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color:var(--text);
-      background:
-        linear-gradient(135deg, rgba(0,0,0,.45), rgba(0,0,0,.45)),
-        url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1600&auto=format&fit=crop') no-repeat center/cover fixed;
-      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
-      min-height:100vh;
+
+    html, body {
+      min-height: 100%;
+      width: 100%;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #050a14;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(20, 52, 96, 0.45) 0%, rgba(5, 10, 20, 0) 60%),
+        radial-gradient(circle at 80% 100%, rgba(16, 40, 72, 0.3) 0%, rgba(5, 10, 20, 0) 55%);
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 14px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
-    .container{
-      max-width:520px; margin:0 auto; padding:24px 18px; text-align:center; min-height:100vh; display:flex; flex-direction:column; justify-content:center;
-      backdrop-filter: saturate(130%);
+
+    /* =========================================
+       MAIN CARD CONTAINER
+       ========================================= */
+    .landing-card {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      background: linear-gradient(180deg, #0d1c34 0%, #091324 52%, #081120 100%);
+      border: 1px solid rgba(96, 145, 210, 0.22);
+      border-radius: 28px;
+      padding: 34px 24px 26px;
+      text-align: center;
+      box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      overflow: hidden;
     }
-    .badge{display:inline-block; font-size:.78rem; padding:6px 10px; border:1px solid #2a2a3a; border-radius:999px; color:#d6eaff; background:rgba(0,240,255,.08); margin-bottom:14px}
-    h1{font-size:1.9rem; line-height:1.2; margin:6px 0 10px; background:linear-gradient(90deg,var(--brand-2),var(--brand)); -webkit-background-clip:text; background-clip:text; color:transparent;}
-    .sub{font-size:1rem; color:var(--muted); margin:0 auto 16px; max-width:36ch}
-    .pill{
-      display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background:rgba(0,255,153,.07); border:1px dashed rgba(0,255,153,.35); color:#d8ffe9; font-size:.9rem; margin:6px 0 18px;
+
+    /* Top subtle radial ambient glow behind avatar */
+    .landing-card::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 320px;
+      height: 220px;
+      background: radial-gradient(circle, rgba(34, 197, 94, 0.08) 0%, rgba(56, 189, 248, 0.07) 45%, transparent 75%);
+      pointer-events: none;
+      z-index: 0;
     }
-    ul.bullets{list-style:none; padding:0; margin:0 0 18px}
-    ul.bullets li{margin:8px 0; color:#e9eef9}
-    .cta{
-      display:inline-block; text-decoration:none; background:var(--brand); color:#041b14; padding:14px 18px; font-weight:700; border-radius:12px; box-shadow:0 0 0 0 rgba(0,255,153,.6); transform:translateZ(0);
-      transition:transform .15s ease;
-      animation:pulse 1.6s infinite;
+
+    /* Subtle Ambient Floating Dots in Background */
+    .bg-dot {
+      position: absolute;
+      border-radius: 50%;
+      background: #3b82f6;
+      pointer-events: none;
+      z-index: 0;
+      animation: floatDot 7s ease-in-out infinite;
     }
-    .cta:active{transform:scale(.98)}
-    @keyframes pulse{
-      0%{box-shadow:0 0 0 0 rgba(0,255,153,.55)}
-      70%{box-shadow:0 0 0 20px rgba(0,255,153,0)}
-      100%{box-shadow:0 0 0 0 rgba(0,255,153,0)}
+    .bg-dot-1 { width: 4px; height: 4px; top: 18%; left: 13%; opacity: 0.35; animation-duration: 6.5s; }
+    .bg-dot-2 { width: 3px; height: 3px; top: 37%; right: 17%; opacity: 0.22; animation-duration: 8s; animation-delay: -2s; }
+    .bg-dot-3 { width: 4px; height: 4px; top: 70%; left: 11%; opacity: 0.14; animation-duration: 7.5s; animation-delay: -4s; }
+    .bg-dot-4 { width: 3px; height: 3px; bottom: 13%; right: 14%; opacity: 0.28; animation-duration: 9s; animation-delay: -1s; }
+
+    @keyframes floatDot {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(6px, -10px) scale(1.25); }
+      66% { transform: translate(-5px, 6px) scale(0.9); }
     }
-    .fineprint{font-size:.86rem; color:var(--muted); margin:18px auto 0; max-width:44ch}
-    .disclaimer{font-size:.78rem; color:#9aa4b2; margin:18px auto 0; max-width:50ch}
-    .safe{display:flex; align-items:center; justify-content:center; gap:8px; margin-top:14px; color:#a1ffd6; font-size:.9rem}
-    .shield{width:18px; height:18px; display:inline-block; border-radius:4px; background:linear-gradient(135deg,#0df,#0f9)}
-    footer{opacity:.8; margin-top:22px; font-size:.78rem; color:#9aa4b2}
+
+    .card-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* =========================================
+       5) STAGGERED ENTRANCE ANIMATIONS
+       ========================================= */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card-content > * {
+      opacity: 0;
+      animation: fadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .card-content > *:nth-child(1) { animation-delay: 0.05s; }
+    .card-content > *:nth-child(2) { animation-delay: 0.14s; }
+    .card-content > *:nth-child(3) { animation-delay: 0.22s; }
+    .card-content > *:nth-child(4) { animation-delay: 0.30s; }
+    .card-content > *:nth-child(5) { animation-delay: 0.38s; }
+    .card-content > *:nth-child(6) { animation-delay: 0.46s; }
+    .card-content > *:nth-child(7) { animation-delay: 0.54s; }
+    .card-content > *:nth-child(8) { animation-delay: 0.62s; }
+    .card-content > *:nth-child(9) { animation-delay: 0.68s; }
+
+    /* =========================================
+       1) AVATAR WITH ROTATING GRADIENT RING
+       ========================================= */
+    .avatar-wrapper {
+      position: relative;
+      width: 168px;
+      height: 168px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Outer subtle dashed circle */
+    .avatar-dashed-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1px dashed rgba(56, 189, 248, 0.35);
+      animation: spinSlow 24s linear infinite reverse;
+    }
+
+    /* Rotating Gradient Ring Container */
+    .avatar-gradient-ring {
+      position: relative;
+      width: 148px;
+      height: 148px;
+      border-radius: 50%;
+      padding: 3.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: avatarGlowPulse 3.5s ease-in-out infinite;
+    }
+
+    /* Separate rotating ::before so the photo stays upright */
+    .avatar-gradient-ring::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: conic-gradient(
+        from 0deg,
+        #f5b942 0deg,
+        #b8dc46 42deg,
+        #2fd669 105deg,
+        #1ccad8 165deg,
+        #1f8ef1 225deg,
+        #3b78e7 295deg,
+        #9b9e56 340deg,
+        #f5b942 360deg
+      );
+      animation: spinSlow 5.5s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes avatarGlowPulse {
+      0%, 100% { box-shadow: 0 0 22px rgba(47, 214, 105, 0.18); }
+      50% { box-shadow: 0 0 34px rgba(28, 202, 216, 0.4); }
+    }
+
+    /* Dark inner spacer ring */
+    .avatar-inner-ring {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #0b1628;
+      padding: 4px;
+      overflow: hidden;
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Pulsing glowing green status dot */
+    .avatar-online-dot {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      background: #1ed760;
+      border: 3px solid #091322;
+      border-radius: 50%;
+      bottom: 8px;
+      right: 12px;
+      box-shadow: 0 0 10px rgba(30, 215, 96, 0.75);
+      z-index: 3;
+      animation: pulseOnline 2s ease-in-out infinite;
+    }
+
+    @keyframes pulseOnline {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(30, 215, 96, 0.65), 0 0 10px rgba(30, 215, 96, 0.75);
+      }
+      50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 0 6px rgba(30, 215, 96, 0), 0 0 16px rgba(30, 215, 96, 0.95);
+      }
+    }
+
+    /* =========================================
+       3) DAILY UPDATES BADGE
+       ========================================= */
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(19, 39, 64, 0.75);
+      border: 1px solid rgba(100, 145, 195, 0.25);
+      margin-bottom: 16px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 6px rgba(34, 197, 94, 0.7);
+      animation: pulseBadgeDot 1.8s ease-in-out infinite;
+    }
+
+    @keyframes pulseBadgeDot {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+        box-shadow: 0 0 6px rgba(34, 197, 94, 0.85);
+      }
+      50% {
+        opacity: 0.5;
+        transform: scale(0.8);
+        box-shadow: 0 0 2px rgba(34, 197, 94, 0.35);
+      }
+    }
+
+    .status-text {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #e2e8f0;
+      text-transform: uppercase;
+    }
+
+    /* =========================================
+       TITLE
+       ========================================= */
+    .brand-title {
+      font-size: clamp(19px, 5.2vw, 23px);
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      color: #ffffff;
+      margin-bottom: 22px;
+      line-height: 1.25;
+      text-shadow:
+        0 0 18px rgba(56, 189, 248, 0.35),
+        0 0 36px rgba(56, 189, 248, 0.16);
+    }
+
+    /* =========================================
+       2) TELEGRAM CTA BUTTON (PULSE + SHIMMER)
+       ========================================= */
+    .cta-button-wrap {
+      padding: 6px;
+      border-radius: 999px;
+      background: rgba(15, 32, 54, 0.65);
+      border: 1px solid rgba(56, 189, 248, 0.12);
+      margin-bottom: 14px;
+    }
+
+    .cta-button {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #32b4f6 0%, #249be3 100%);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 17.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      box-shadow:
+        0 8px 22px rgba(42, 171, 238, 0.32),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      cursor: pointer;
+      transition: transform 0.2s ease, filter 0.2s ease;
+      animation: ctaBreath 2.8s ease-in-out infinite;
+    }
+
+    /* Diagonal Shimmer Sweep */
+    .cta-button::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(
+        115deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.35) 50%,
+        transparent 100%
+      );
+      transform: skewX(-20deg);
+      animation: shimmerSweep 3.2s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes ctaBreath {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow:
+          0 8px 22px rgba(42, 171, 238, 0.32),
+          inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      }
+      50% {
+        transform: scale(1.018);
+        box-shadow:
+          0 12px 30px rgba(42, 171, 238, 0.58),
+          inset 0 1px 0 rgba(255, 255, 255, 0.38);
+      }
+    }
+
+    @keyframes shimmerSweep {
+      0% { left: -120%; }
+      45%, 100% { left: 160%; }
+    }
+
+    .cta-button:hover {
+      filter: brightness(1.08);
+      transform: translateY(-2px) scale(1.02);
+    }
+
+    .cta-button:active {
+      transform: translateY(0) scale(0.99);
+    }
+
+    .tg-icon-circle {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .tg-icon-circle svg {
+      width: 15px;
+      height: 15px;
+      fill: #249be3;
+      margin-right: 1px;
+    }
+
+    .cta-arrow {
+      font-size: 19px;
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    /* Subtext below CTA */
+    .cta-subtext {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 13px;
+      color: #94a3b8;
+      margin-bottom: 28px;
+    }
+
+    /* =========================================
+       4) 3-STEP HORIZONTAL FLOW
+       ========================================= */
+    .steps-container {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    /* Connecting horizontal lines with flowing glow */
+    .step-line-1 {
+      position: absolute;
+      top: 26px;
+      left: 22%;
+      width: 26%;
+      height: 1.5px;
+      background: linear-gradient(90deg, rgba(100, 125, 160, 0.25) 0%, #22c55e 100%);
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .step-line-2 {
+      position: absolute;
+      top: 26px;
+      left: 52%;
+      width: 26%;
+      height: 1.5px;
+      background: rgba(100, 130, 165, 0.28);
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .step-line-1::after,
+    .step-line-2::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -50%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, #38bdf8, transparent);
+      animation: lineFlow 2.6s linear infinite;
+    }
+
+    .step-line-2::after {
+      animation-delay: 1.3s;
+    }
+
+    @keyframes lineFlow {
+      0% { left: -50%; }
+      100% { left: 120%; }
+    }
+
+    .step-item {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: default;
+    }
+
+    .step-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: #132033;
+      border: 1px solid rgba(110, 145, 190, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 9px;
+      font-size: 22px;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .step-box.active {
+      border-color: rgba(56, 189, 248, 0.72);
+      box-shadow: 0 0 16px rgba(56, 189, 248, 0.22);
+    }
+
+    /* 6) Hover lift & border glow on step icons */
+    .step-item:hover .step-box {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.85);
+      box-shadow: 0 10px 22px rgba(56, 189, 248, 0.28);
+    }
+
+    .step-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: #cbd5e1;
+      line-height: 1.3;
+    }
+
+    /* =========================================
+       6) 2x2 FEATURE GRID (HOVER LIFT & GLOW)
+       ========================================= */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .feature-card {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      background: #111d30;
+      border: 1px solid rgba(100, 140, 190, 0.2);
+      border-radius: 16px;
+      padding: 13px 12px;
+      text-align: left;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.58);
+      background: #14243b;
+      box-shadow: 0 8px 20px rgba(14, 165, 233, 0.18);
+    }
+
+    .feature-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: rgba(30, 58, 95, 0.45);
+      border: 1px solid rgba(96, 165, 250, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .feature-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #f1f5f9;
+      line-height: 1.28;
+    }
+
+    /* =========================================
+       FOOTER TRUST BADGES
+       ========================================= */
+    .footer-divider {
+      height: 1px;
+      background: rgba(148, 163, 184, 0.12);
+      margin-bottom: 15px;
+    }
+
+    .footer-badges {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 12.5px;
+      color: #94a3b8;
+      margin-bottom: 16px;
+    }
+
+    .footer-badge-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* =========================================
+       META & SEBI DISCLAIMER
+       ========================================= */
+    .disclaimer-box {
+      border-top: 1px solid rgba(148, 163, 184, 0.08);
+      padding-top: 12px;
+      font-size: 10.5px;
+      line-height: 1.48;
+      color: #64748b;
+      text-align: center;
+    }
+
+    .disclaimer-box strong {
+      color: #7c8da4;
+      font-weight: 600;
+    }
+
+    @media (max-width: 360px) {
+      .landing-card {
+        padding: 28px 16px 22px;
+      }
+      .feature-card {
+        padding: 11px 9px;
+        gap: 8px;
+      }
+      .feature-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+      }
+      .feature-title {
+        font-size: 11.8px;
+      }
+    }
   </style>
 </head>
 <body>
-  <main class="container">
-    <span class="badge">100% Educational • Policy Safe</span>
-    <h1>Master the Market – Beginner's Guide</h1>
-    <p class="sub">Master the basics with beginner-friendly lessons</p>
+  <main class="landing-card">
+    <!-- Subtle Floating Background Dots -->
+    <span class="bg-dot bg-dot-1" aria-hidden="true"></span>
+    <span class="bg-dot bg-dot-2" aria-hidden="true"></span>
+    <span class="bg-dot bg-dot-3" aria-hidden="true"></span>
+    <span class="bg-dot bg-dot-4" aria-hidden="true"></span>
 
-    <div class="pill">🚫 No Buy/Sell Tips • ✅ For Learning Purpose Only</div>
+    <div class="card-content">
+      <!-- 1. Avatar with Rotating Glowing Ring & Pulsing Online Dot -->
+      <div class="avatar-wrapper">
+        <div class="avatar-dashed-ring"></div>
+        <div class="avatar-gradient-ring">
+          <div class="avatar-inner-ring">
+            <!-- Replace src URL below with your own profile image URL -->
+            <img
+              src="karoljpg"
+              alt="Gujrati Trader Profile"
+              class="avatar-img"
+              onerror="this.src='https://placehold.co/300x300/1e293b/f8fafc?text=GT'"
+            />
+          </div>
+        </div>
+        <span class="avatar-online-dot" aria-hidden="true"></span>
+      </div>
 
-    <ul class="bullets" aria-label="What you'll learn">
-      <li>• Chart basics & risk rules (no return promises)</li>
-      <li>• How to read trends without speculation</li>
-      <li>• Market discipline & common mistakes</li>
-    </ul>
+      <!-- 2. DAILY UPDATES Pill Badge -->
+      <div>
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span class="status-text">DAILY UPDATES</span>
+        </div>
+      </div>
 
-    <!-- CTA goes to a page-specific bridge -->
-    <a class="cta" href="bridge-lp77.html" rel="nofollow">Start Learning</a>
+      <!-- 3. Brand Title -->
+      <h1 class="brand-title">TRADE WITH KAROL 📈 ( SEBI REGISTERED)</h1>
 
-    <div class="safe"><span class="shield" aria-hidden="true"></span> Ad Policy Friendly Content</div>
+      <!-- 4. Telegram CTA Button -->
+      <div class="cta-button-wrap">
+        <a href="https://t.me/+Hq44wWa6fIgzNzc9" class="cta-button" id="joinBtn" target="_blank" rel="noopener noreferrer">
+          <span class="tg-icon-circle" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+            </svg>
+          </span>
+          <span>JOIN Telegram Channel</span>
+          <span class="cta-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
 
-    <p class="fineprint">We focus on concepts & frameworks suitable for beginners.</p>
-    <p class="disclaimer"><em>This website is for educational purposes only. We do not provide investment, trading, or financial advice.</em></p>
+      <!-- 5. Lock Subtext -->
+      <p class="cta-subtext">
+        <span aria-hidden="true">🔒</span>
+        <span>Opens in the Telegram app · Free</span>
+      </p>
 
-    <footer>© <span id="y"></span> Market Basics Learning Hub</footer>
+      <!-- 6. 3-Step Horizontal Flow -->
+      <section class="steps-container" aria-label="How to join steps">
+        <div class="step-line-1" aria-hidden="true"></div>
+        <div class="step-line-2" aria-hidden="true"></div>
+
+        <div class="step-item">
+          <div class="step-box" aria-hidden="true">👆</div>
+          <span class="step-label">Tap the<br />button</span>
+        </div>
+
+        <div class="step-item">
+          <div class="step-box" aria-hidden="true">📩</div>
+          <span class="step-label">Request<br />to Join</span>
+        </div>
+
+        <div class="step-item">
+          <div class="step-box active" aria-hidden="true">✅</div>
+          <span class="step-label">Get<br />approved</span>
+        </div>
+      </section>
+
+      <!-- 7. 2x2 Feature Grid -->
+      <section class="features-grid" aria-label="Channel features">
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">📊</div>
+          <div class="feature-title">Daily Market<br />Update</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">📚</div>
+          <div class="feature-title">Trading<br />Learning</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🛡️</div>
+          <div class="feature-title">Risk<br />Management</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">💬</div>
+          <div class="feature-title">Learning<br />Community</div>
+        </div>
+      </section>
+
+      <!-- 8. Footer Trust Row -->
+      <div class="footer-divider" aria-hidden="true"></div>
+      <footer class="footer-badges">
+        <span class="footer-badge-item">
+          <span aria-hidden="true">🔒</span> Secure link
+        </span>
+        <span class="footer-badge-item">
+          <span aria-hidden="true">⚡</span> Instant
+        </span>
+        <span class="footer-badge-item">
+          <span aria-hidden="true">✓</span> No payment
+        </span>
+      </footer>
+
+      <!-- 9. Meta & SEBI Disclaimer -->
+      <div class="disclaimer-box">
+        <strong>Disclaimer:</strong> This page is not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc. (Facebook/Instagram) or Telegram. All content shared is strictly for educational and informational purposes only and should not be construed as financial or investment advice. We are not SEBI registered investment advisors.
+      </div>
+    </div>
   </main>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
